@@ -2,6 +2,12 @@
 
 This repository was created automatically for code verification.
 
+Current capabilities:
+- add
+- multiply
+- subtract
+- divide (raises `ValueError` on zero divisor)
+
 ## Run tests
 
 ```bash
